@@ -4,7 +4,13 @@ Date: 2023-01-26
 
 Here are some of my recent and upcoming speaking events.
 
-- **Advancing Inclusive AI: Rethinking How We Collect and Use Disability Data**. Panel Speaker. [M-Enabling Summit 2026](https://www.m-enabling.com/event/c303ac78-b6b9-45b3-a375-10f9ea7bc56b/m-enabling-summit?environment=P2). Arlington, Virginia. Oct 7, 2026. 
+- **The Effect of Self Disclosure on Perceived Competency of People Who Stutter in Online Job Interviews: A Cross-Cultural Study**. Conference presentation. The 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26). Oct 28. 2026. [Paper](https://doi.org/10.1145/3797867.3828982), [Slides]({static}/pdfs/self_disclosure_assets26.pdf).
+
+- **Navigating AI Interview with a Stutter**. Invited presentation. [50 Million Voices](https://www.50millionvoices.org/). Online. Oct 14, 2026. [Slides]({static}/pdfs/50mv_ai_interview.pdf)
+
+- **California Disability Community Town Hall**. Panel speaker. [Disability and Philanthropy Forum](https://disabilityphilanthropy.org/events/town-hall/los-angeles/). Los Angeles, California, Oct 8, 2026.
+
+- **Advancing Inclusive AI: Rethinking How We Collect and Use Disability Data**. Panel Speaker. [M-Enabling Summit 2026](https://www.m-enabling.com/event/c303ac78-b6b9-45b3-a375-10f9ea7bc56b/m-enabling-summit?environment=P2). Arlington, Virginia. Oct 6, 2026. 
 
 - **AI: Friend or Foe?**. Plenary Speaker. [STAMMAFEST '26](https://stammafest.org/programme). Northampton, UK. Aug 22, 2026.
 
