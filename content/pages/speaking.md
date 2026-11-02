@@ -4,9 +4,9 @@ Date: 2023-01-26
 
 Here are some of my recent and upcoming speaking events.
 
-- **The Effect of Self Disclosure on Perceived Competency of People Who Stutter in Online Job Interviews: A Cross-Cultural Study**. Conference presentation. The 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26). Oct 28. 2026. [Paper](https://doi.org/10.1145/3797867.3828982), [Slides]({static}/pdfs/self_disclosure_assets26.pdf).
+- **The Effect of Self Disclosure on Perceived Competency of People Who Stutter in Online Job Interviews: A Cross-Cultural Study**. Conference presentation. The 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26). Oct 28. 2026. [[Paper](https://doi.org/10.1145/3797867.3828982), [Slides]({static}/pdfs/self_disclosure_assets26.pdf)].
 
-- **Navigating AI Interview with a Stutter**. Invited presentation. [50 Million Voices](https://www.50millionvoices.org/). Online. Oct 14, 2026. [Slides]({static}/pdfs/50mv_ai_interview.pdf)
+- **Navigating AI Interview with a Stutter**. Invited presentation. [50 Million Voices](https://www.50millionvoices.org/). Online. Oct 14, 2026. [[Slides]({static}/pdfs/50mv_ai_interview.pdf)].
 
 - **California Disability Community Town Hall**. Panel speaker. [Disability and Philanthropy Forum](https://disabilityphilanthropy.org/events/town-hall/los-angeles/). Los Angeles, California, Oct 8, 2026.
 
