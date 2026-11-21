@@ -16,6 +16,8 @@ Here are some of my recent and upcoming speaking events.
 
 - **Advancing Inclusive AI: Rethinking How We Collect and Use Disability Data**. Panel Speaker. [M-Enabling Summit 2026](https://www.m-enabling.com/event/c303ac78-b6b9-45b3-a375-10f9ea7bc56b/m-enabling-summit?environment=P2). Arlington, Virginia. Oct 6, 2026. 
 
+- **Making Room for Speech Diversity: A 50 Year Retrospective of Speech Science and Technology through a Neurodivergent Lens**. Conference presentation. InterSpeech 2026. Sep 30, 2026. [[Slides]({static}/pdfs/interspeech26_slides.pdf)]
+
 - **AI: Friend or Foe?**. Plenary Speaker. [STAMMAFEST '26](https://stammafest.org/programme). Northampton, UK. Aug 22, 2026.
 
 - **Stuttering and Disability Summit**. Invited Speaker at SxSW, Austin, Texas. Mar 17, 2026.
