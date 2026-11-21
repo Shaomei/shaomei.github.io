@@ -4,6 +4,10 @@ Date: 2023-01-26
 
 Here are some of my recent and upcoming speaking events.
 
+- **Make Every Voice Heard: From Meta to Tech Nonprofit**. Invited presentation. Silicon Valley Tsinghua Alumni Association. Online. Nov 19, 2026. [[Flyer]({static}/pdfs/Tsinghua_alumni_flyer.png), [Slides]({static}/pdfs/AImpower-overview.pdf)]  
+
+- **Finding Power in the Margin: From Silicon Valley to Community Technology**. Invited presentation. Social Dynamics Lab, Cornell University. Online. Nov 19, 2026. [[Slides]({static}/pdfs/Cornell_SDL_presentation.pdf)]
+
 - **The Effect of Self Disclosure on Perceived Competency of People Who Stutter in Online Job Interviews: A Cross-Cultural Study**. Conference presentation. The 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26). Oct 28. 2026. [[Paper](https://doi.org/10.1145/3797867.3828982), [Slides]({static}/pdfs/self_disclosure_assets26.pdf)].
 
 - **Navigating AI Interview with a Stutter**. Invited presentation. [50 Million Voices](https://www.50millionvoices.org/). Online. Oct 14, 2026. [[Slides]({static}/pdfs/50mv_ai_interview.pdf)].

@@ -4,6 +4,12 @@ Date: 2025-09-03
 
 Here is a list of selected press coverage and reporting on my previous and current work by media outlets and other organizations.
 
+- [**Navigating AI Interviews with a Stutter: Insights from Our Global Event**](https://www.50millionvoices.org/ai-interviews-stutter/). 50 Million Voices. Nov 16, 2026.
+
+- [**科技烏托邦，可以給視障者「一雙眼睛」嗎？(Can technology give visually impaired people new ways of seeing?)**](https://campaign.theinitium.com/20260915-mainland-can-technology-give-visually-impaired-people-new-ways-of-seeing/) (in Chinese). 端傳媒 (The Initium). Sep 15, 2026. 
+
+- [**AI Tools for People Who Stutter: The Use of Personalized Voice Technology**](https://www.linkedin.com/pulse/ai-tools-people-who-stutter-use-personalized-w3p5e?trk=public_post_feed-article-content). National Stuttering Association. Feb 17, 2026.
+
 - [**Company seeks stammering samples to train AI**](https://stamma.org/news/company-seeks-stammering-samples-train-ai). STAMMA (the British Association of People who Stammer). Jul 7, 2025.
 
 - [**Project partnering with AImpower.org to recruit people who stutter**](https://speechaccessibilityproject.beckman.illinois.edu/article/2025/07/03/project-partnering-with-aimpower.org-to-recruit-people-who-stutter). University of Illinois, Urbana-Champaign. Jul 3, 2025
